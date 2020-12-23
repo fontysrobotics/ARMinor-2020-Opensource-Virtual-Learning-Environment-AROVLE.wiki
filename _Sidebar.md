@@ -11,3 +11,4 @@
 * [5.Heterogeneous robot](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/Heterogeneous-robot:)
 * [6.Mapping](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/Mapping)
 * [7.Navigation](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/Navigation)
+* [8.ROS Control](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/RosControl)
