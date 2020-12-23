@@ -9,3 +9,4 @@
 * [3.Intro to Gazebo](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/Introduction-to-Gazebo)
 * [4.Modeling a simple robot](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/Modeling-a-simple-robot)
 * [5.Heterogeneous robot](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/Heterogeneous-robot:)
+* [6.Mapping](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/Mapping)
