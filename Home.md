@@ -12,7 +12,8 @@ Finally, a way to integrate MATLAB and MATLAB Simulink models in ROS through cod
 
 Video Tutorials can be found [Here](https://youtube.com/playlist?list=PLamjfcg4QpYQZbtbuJID6J8oNES9bjOil)
 
-To follow these tutorials, there is a package you can download to work along.
+Text Tutorials can be found [Here](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki)
+
 
 These tutorials are made to be used with ROS Melodic Morenia and Ubuntu 18.04.4 Bionic Beaver.
 
