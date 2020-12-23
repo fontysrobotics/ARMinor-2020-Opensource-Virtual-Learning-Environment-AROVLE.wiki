@@ -10,6 +10,8 @@ The first tutorials describe how to make and set up a robot model in a unified r
 Then mapping and navigation are described, as well as how to use ROS control to control the robot. After this, how to control the manipulator by using ROS Industrial and ROS MoveIt!.
 Finally, a way to integrate MATLAB and MATLAB Simulink models in ROS through code generation is shown.
 
+Video Tutorials can be found [Here](https://youtube.com/playlist?list=PLamjfcg4QpYQZbtbuJID6J8oNES9bjOil)
+
 To follow these tutorials, there is a package you can download to work along.
 
 These tutorials are made to be used with ROS Melodic Morenia and Ubuntu 18.04.4 Bionic Beaver.
