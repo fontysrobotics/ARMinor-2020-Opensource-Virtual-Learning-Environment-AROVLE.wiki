@@ -14,3 +14,4 @@
 * [8.ROS Control](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/RosControl)
 * [9.Moveit!](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/ManipulatorControlusingMoveit)
 * [10.Cartesian Path Planning](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/Cartesian-Path-Planning)
+* [11.Matlab & ROS](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/Matlab-&-ROS)
