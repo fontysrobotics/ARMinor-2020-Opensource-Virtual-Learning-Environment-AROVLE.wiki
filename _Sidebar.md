@@ -1,4 +1,4 @@
-**WIKI**
+**AROVLE**
 
 * [Home](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki)
 
