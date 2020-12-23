@@ -4,7 +4,7 @@
 
 **Tutorials**
 
-* [Intro to Ubuntu](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/Introduction-to-Ubuntu)
-* [Intro to ROS](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/Introduction-to-ROS)
-* [Intro to Gazebo](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/Introduction-to-Gazebo)
-* [Modeling a simple robot](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/Modeling-a-simple-robot)
+* [1.Intro to Ubuntu](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/Introduction-to-Ubuntu)
+* [2.Intro to ROS](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/Introduction-to-ROS)
+* [3.Intro to Gazebo](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/Introduction-to-Gazebo)
+* [4.Modeling a simple robot](https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE/wiki/Modeling-a-simple-robot)
