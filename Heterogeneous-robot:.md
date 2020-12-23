@@ -447,3 +447,42 @@ After definingt the link and joints in our example_urdf.urdf.xacro, we can add t
 Below is a visualization of the camera sensor in rviz.
 
 ![](https://lh3.googleusercontent.com/eLtYWQD2d_naFzhfotqaE9fXscvXroIc-2c-kikDTaN9NN64FxyXlWWf977kEiXXRe7JWUAGqcEFUkwRJLNtNhqq7btvwAiQxqI8MnwCsMmaJt-kUvFRj3ICxu6rriNmCyhPbvghtaNsmRE5pBOO5LqMqrHmDSIqtbAldnT771R1v9_lFoWDknXNvls1uZyUZyZAgN5IJhZMl2WoLjNYjQ_lkpXqgywtY44HAVr-pl8Des9SCNI0kGkfc-Tra5L3sqYc28KqARFaFwURiYnlELW4gIT4KF18MDkULzXG80nhZbpxvfoJ-p-B1HasqhCLWiG7zQtdQ5nxfbC42FwnC7lWVffOjgIwdGGt3HK21J99AnOUCSLDCgPl9mf4Tud1zYLNem57m7LwxyX5MpSrgVGIkTKO6zuc1OSq4k5ALiTNw-1lEElB8I_7o7ypjyhG8rs9vvrBP2nSvWd5YkALR4z-AdK5K-er--2N3WrdFdhYCfX1NW6Jij6T4C6geUZSjcKGuAVSHgHCPrNUcmC934GZpLGuDyH35lCNeeRkqGRvY8QyI_PgbWt4gwlktk7evrR2zwq8DZR9lWqu7vDl6watgwD1lfs_HQk2XBq8Sj1QAGweJbP7jmYZXVkL4VqmkLxUZLgn-xhC17K80TerBtdJc-95pkSYujOdK_JXM7HXW6vEVwsplRI04PQ=w1602-h934-no?authuser=0)
+
+
+
+## 5.4 Simulation environment:
+
+Now that we’ve modeled our own robot, it’s time to actually simulate it in Gazebo. To do so, we’re going to clone a git repository to download a world file, and  add it to our gazebo launch file.
+The first step is to clone the git repository. To do this, you need to  install git, if you don’t already have it. To do so, open a terminal window and enter this command:
+`$ sudo apt install git`
+
+Now, let’s navigate to our catkin workspace, and make a new directory called house_world to clone the repository into:
+
+`$ cd catkin_ws/src`
+
+`$ mkdir house_world`
+
+Then, navigate to the directory you just made, initialize git, and clone the repository:
+
+`$ cd house_world`
+
+`$ git init`
+
+`$ git clone https://github.com/fontysrobotics/ARMinor-2020-Opensource-Virtual-Learning-Environment-AROVLE`
+
+If you look in the directory you just cloned into, you’ll notice there are 2 new directories there, called worlds and models. These include all the models for a world with a  house in it, which we will now add to the launch file.
+
+Open gazebo.launch and add the following;
+
+`<include file="$(find gazebo_ros)/launch/empty_world.launch">`
+   `<arg name="world_name" value="$(find example_urdf)/worlds/house.world"/>`
+   `<arg name="paused" value="false"/>`
+   `<arg name="use_sim_time" value="true"/>`
+   `<arg name="gui" value="true"/>`
+   `<arg name="headless" value="false"/>`
+   `<arg name="debug" value="false"/>`
+ `</include>`
+
+Now launch gazebo.launch to start the simulation.
+
+![](https://lh3.googleusercontent.com/vckWFM8zp5m7OSuzP-wp6BcffkPjdoGpcGlnHd_HcOwUuh-gYf4YeJUTa5sFqZdMmT5hP0_3cEdusOfwYYEnWRp-__zvMGS17UhL_UfPW6CTowBWlVPYobz16Yt3qRM3gwNFtyeRXpUfMfnpOG5l4yeN4mDxxqeuDpzOCFv6B7nZEjBABqN2yRNTsF6hrHQIPL0pHO8m_yXF7XLQYJo7D6O7tt_uv3_Z7joLjgSizqKS46NCo9Sbphz8kVtvcLk3e695QXVtVUn6LQC0WIy6W6AMESWLg5h6TdSCZyT8ZrWoWS-Mjjxv5Xcc8iUtsZ7eo8pAKEFpiWvEySZ3JADwucbjkKNpJYTPqxx-MgB78Pc2zW-lq05x9Z89d13T_Is4qOzU3uXftMkjDlNxvACKojqGulWMSrRzm_IoOiQIwOB8cAlVzutP5W5Goosyxs0oZN2qpexjUe4j_5PoX2QHwMRtdGlG6GYAHQEXtiTl2FJAFRvqnxE2-NjzXDss5n3FH73-jYDqYEkzUT9mp51MagD5EuriVNxTfVfFNeSzdaTTQvurZN9fJ_vlfp5A-5MC4_ljZjstHegZ133p9n1KflzlOo-QAC4sjB8gN2B_B8X9pfr7qJxTyLFV_PooRyfq6KNtfolu6OFquwAV1NlIWeU-ZdfWFodmLoJoZQgwSqnhgYsP6SJ4p0q6iUA=w322-h222-no?authuser=0)
